@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "C50-GSat-OOP03": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
